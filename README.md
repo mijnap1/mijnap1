@@ -3,7 +3,6 @@
 </p>
 <h2 align="center">Full Stack Developer</h2>
 
----
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,express,py,java,git,figma,photoshop,docker,vscode,vercel" />
 </p>
